@@ -1,0 +1,5 @@
+{
+  "name": "meu-robo",
+  "main": "robo-completo.js",
+  "scripts": { "start": "node robo-completo.js" }
+}
